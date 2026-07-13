@@ -45,4 +45,5 @@ yarn-error.*
 /ios
 /android
 
+AGENTS.md
 CLAUDE.md
