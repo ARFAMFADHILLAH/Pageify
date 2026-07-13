@@ -8,6 +8,7 @@ node_modules/
 dist/
 web-build/
 expo-env.d.ts
+nativewind-env.d.ts
 
 # Native
 .kotlin/
@@ -30,6 +31,10 @@ yarn-error.*
 .DS_Store
 *.pem
 
+# Editor
+.claude/
+.vscode/
+
 # local env files
 .env*.local
 
@@ -39,3 +44,5 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+CLAUDE.md
