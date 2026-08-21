@@ -1,6 +1,6 @@
-import { View, Text, ScrollView } from 'react-native';
+import { View, Text, ScrollView, Image } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { router } from 'expo-router';
+import { useRouter } from 'expo-router';
 import { CategorySection } from '../components/CategorySection';
 
 const CATEGORIES = [
@@ -34,18 +34,28 @@ const CATEGORIES = [
 ];
 
 export default function Dashboard() {
+  const router = useRouter();
+
   return (
     <SafeAreaView className="flex-1 bg-paper">
       <ScrollView className="flex-1 px-4" showsVerticalScrollIndicator={false}>
         <View className="py-6 items-center">
-          <View className="w-14 h-14 rounded-2xl bg-moss items-center justify-center mb-3 shadow-sm">
-            <Text className="text-2xl text-white font-semibold">P</Text>
-          </View>
-          <Text className="text-3xl text-ink font-semibold tracking-tight">Pageify</Text>
-          <Text className="text-sm text-inkSecondary mt-1 text-center max-w-xs">
-            Tools PDF & gambar gratis — langsung di browser
-          </Text>
-        </View>
+  <View className="w-28 h-28 rounded-2xl bg-black items-center justify-center mb-3 shadow-sm overflow-hidden relative">
+    <Image 
+      source={require('../assets/pageify.png')} 
+      style={{
+        width: 130,
+        height: 130,
+        position: 'absolute',
+        top: -6, // Mengangkat ikon sedikit ke atas agar pas di tengah
+      }}
+      resizeMode="contain"
+    />
+  </View>
+  <Text className="text-sm text-inkSecondary mt-1 text-center max-w-xs">
+    Tools PDF & gambar gratis — langsung di browser
+  </Text>
+</View>
 
         {CATEGORIES.map((cat) => (
           <CategorySection
