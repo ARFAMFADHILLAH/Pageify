@@ -28,6 +28,9 @@ jobs:
       - name: Build APK with EAS
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
-        run: eas build --platform android --profile preview --non-interactive --no-wait
+        run: |
+          echo "Checking EAS auth..."
+          npx eas whoami || true
+          eas build --platform android --profile preview --non-interactive --no-wait
 
 
