@@ -2,6 +2,7 @@
   "expo": {
     "name": "Pageify",
     "slug": "pageify",
+    "owner": "arfamfadhillah",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -14,6 +15,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.arfamfadhillah.pageify",
       "adaptiveIcon": {
         "backgroundColor": "#f6f3ec"
       }
@@ -24,6 +26,11 @@
     },
     "plugins": [
       "expo-router"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "pageify-project-id"
+      }
+    }
   }
 }
