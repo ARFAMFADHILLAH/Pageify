@@ -26,11 +26,6 @@
     },
     "plugins": [
       "expo-router"
-    ],
-    "extra": {
-      "eas": {
-        "projectId": "pageify-project-id"
-      }
-    }
+    ]
   }
 }
